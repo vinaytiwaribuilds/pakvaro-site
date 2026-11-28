@@ -1,0 +1,7 @@
+/* Hallmark · shape: Long Document (reference builds, proof, scope, privacy, terms, the ThingsBoard scope, the guides and the 404) · genre: modern-minimal · theme: brand · redesign: full
+ * paper: oklch(99.6% 0.002 260) · accent: oklch(56.7% 0.239 260.5) · display: Manrope 800 · body: Manrope 400/600 · hero: Banner on the ink band · nav: shared edge-aligned bar · footer: shared mast · signature: each clause as a row, its name on the left
+ * axes: light/grotesk-sans/chromatic-blue · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V3 · weakest: V, the document pages share one system on purpose; the clause rows and the evidence index carry each page */
+/* Hallmark · waive 78 · Long Document pages whose heads name clauses and guide steps · each clause name sits beside its text at the title size so the scope, the notices and the checklists read as documents */
+/* Linked before styles.css on the document pages, so their stamp declares the Banner posture. The rules live in styles.css. */
+.document-page:focus-visible{outline:2px solid var(--color-focus);outline-offset:2px}
